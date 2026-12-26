@@ -1,0 +1,15 @@
+# Local smoothing for half-waves on closed Riemannian manifolds in dimensions at least six
+
+> Local smoothing for the half-wave propagator on smooth closed Riemannian manifolds in even dimensions n ≥ 6, for 2 + 8/(3n − 2) ≤ p &lt; ∞. The argument uses wave packet energy estimates at successive scales.
+
+Ziming Wang · Preprint · 26 Dec 2026
+
+## Paper
+
+- [Paper website](https://wzm924.github.io/local-smoothing-half-waves-closed-manifolds/)
+- [Full text PDF](https://wzm924.github.io/local-smoothing-half-waves-closed-manifolds/main.pdf)
+- [BibTeX](https://wzm924.github.io/local-smoothing-half-waves-closed-manifolds/citation.bib)
+- [Citation file](https://wzm924.github.io/local-smoothing-half-waves-closed-manifolds/CITATION.cff)
+- [DOI 10.5281/zenodo.25652563](https://doi.org/10.5281/zenodo.25652563)
+- [Research summary](https://wzm924.github.io/local-smoothing-half-waves-closed-manifolds/paper.md)
+- [Repository](https://github.com/wzm924/local-smoothing-half-waves-closed-manifolds)
